@@ -1,0 +1,1296 @@
+{
+  "build": "py313h1c6eee0_0",
+  "build_number": 0,
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208"
+  ],
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "md5": "d6b19b92e595fa8426cce9e33883e5b8",
+  "name": "tornado",
+  "sha256": "64ed804569b91a491047b57bd8df2ac2ae17e47a14f26b9f763232d7ac08e4f6",
+  "size": 1029585,
+  "subdir": "win-64",
+  "timestamp": 1794902167914,
+  "version": "6.6.1",
+  "fn": "tornado-6.6.1-py313h1c6eee0_0.conda",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/tornado-6.6.1-py313h1c6eee0_0.conda",
+  "channel": "https://repo.anaconda.com/pkgs/main/",
+  "extracted_package_dir": "C:\\Users\\stech\\AppData\\Local\\rattler\\cache\\pkgs\\tornado-6.6.1-py313h1c6eee0_0",
+  "requested_specs": [],
+  "files": [
+    "Lib/site-packages/tornado/__init__.py",
+    "Lib/site-packages/tornado/__init__.pyi",
+    "Lib/site-packages/tornado/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/_locale_data.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/auth.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/autoreload.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/concurrent.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/curl_httpclient.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/escape.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/gen.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/http1connection.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/httpclient.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/httpserver.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/httputil.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/ioloop.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/iostream.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/locale.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/locks.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/log.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/netutil.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/options.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/process.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/queues.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/routing.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/simple_httpclient.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/tcpclient.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/tcpserver.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/template.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/testing.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/util.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/web.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/websocket.cpython-313.pyc",
+    "Lib/site-packages/tornado/__pycache__/wsgi.cpython-313.pyc",
+    "Lib/site-packages/tornado/_locale_data.py",
+    "Lib/site-packages/tornado/auth.py",
+    "Lib/site-packages/tornado/autoreload.py",
+    "Lib/site-packages/tornado/concurrent.py",
+    "Lib/site-packages/tornado/curl_httpclient.py",
+    "Lib/site-packages/tornado/escape.py",
+    "Lib/site-packages/tornado/gen.py",
+    "Lib/site-packages/tornado/http1connection.py",
+    "Lib/site-packages/tornado/httpclient.py",
+    "Lib/site-packages/tornado/httpserver.py",
+    "Lib/site-packages/tornado/httputil.py",
+    "Lib/site-packages/tornado/ioloop.py",
+    "Lib/site-packages/tornado/iostream.py",
+    "Lib/site-packages/tornado/locale.py",
+    "Lib/site-packages/tornado/locks.py",
+    "Lib/site-packages/tornado/log.py",
+    "Lib/site-packages/tornado/netutil.py",
+    "Lib/site-packages/tornado/options.py",
+    "Lib/site-packages/tornado/platform/__init__.py",
+    "Lib/site-packages/tornado/platform/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tornado/platform/__pycache__/asyncio.cpython-313.pyc",
+    "Lib/site-packages/tornado/platform/__pycache__/caresresolver.cpython-313.pyc",
+    "Lib/site-packages/tornado/platform/__pycache__/twisted.cpython-313.pyc",
+    "Lib/site-packages/tornado/platform/asyncio.py",
+    "Lib/site-packages/tornado/platform/caresresolver.py",
+    "Lib/site-packages/tornado/platform/twisted.py",
+    "Lib/site-packages/tornado/process.py",
+    "Lib/site-packages/tornado/py.typed",
+    "Lib/site-packages/tornado/queues.py",
+    "Lib/site-packages/tornado/routing.py",
+    "Lib/site-packages/tornado/simple_httpclient.py",
+    "Lib/site-packages/tornado/speedups.pyd",
+    "Lib/site-packages/tornado/speedups.pyi",
+    "Lib/site-packages/tornado/tcpclient.py",
+    "Lib/site-packages/tornado/tcpserver.py",
+    "Lib/site-packages/tornado/template.py",
+    "Lib/site-packages/tornado/test/__init__.py",
+    "Lib/site-packages/tornado/test/__main__.py",
+    "Lib/site-packages/tornado/test/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/__main__.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/api_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/asyncio_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/auth_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/autoreload_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/circlerefs_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/concurrent_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/curl_httpclient_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/escape_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/gen_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/http1connection_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/httpclient_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/httpserver_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/httputil_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/import_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/ioloop_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/iostream_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/locale_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/locks_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/log_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/netutil_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/options_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/process_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/property_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/queues_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/resolve_test_helper.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/routing_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/runtests.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/security_corpus_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/simple_httpclient_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/tcpclient_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/tcpserver_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/template_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/testing_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/twisted_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/util.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/util_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/web_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/websocket_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/__pycache__/wsgi_test.cpython-313.pyc",
+    "Lib/site-packages/tornado/test/api.txt",
+    "Lib/site-packages/tornado/test/api_test.py",
+    "Lib/site-packages/tornado/test/asyncio_test.py",
+    "Lib/site-packages/tornado/test/auth_test.py",
+    "Lib/site-packages/tornado/test/autoreload_test.py",
+    "Lib/site-packages/tornado/test/circlerefs_test.py",
+    "Lib/site-packages/tornado/test/concurrent_test.py",
+    "Lib/site-packages/tornado/test/csv_translations/fr_FR.csv",
+    "Lib/site-packages/tornado/test/curl_httpclient_test.py",
+    "Lib/site-packages/tornado/test/escape_test.py",
+    "Lib/site-packages/tornado/test/gen_test.py",
+    "Lib/site-packages/tornado/test/gettext_translations/fr_FR/LC_MESSAGES/tornado_test.mo",
+    "Lib/site-packages/tornado/test/gettext_translations/fr_FR/LC_MESSAGES/tornado_test.po",
+    "Lib/site-packages/tornado/test/http1connection_test.py",
+    "Lib/site-packages/tornado/test/httpclient_test.py",
+    "Lib/site-packages/tornado/test/httpserver_test.py",
+    "Lib/site-packages/tornado/test/httputil_test.py",
+    "Lib/site-packages/tornado/test/import_test.py",
+    "Lib/site-packages/tornado/test/ioloop_test.py",
+    "Lib/site-packages/tornado/test/iostream_test.py",
+    "Lib/site-packages/tornado/test/locale_test.py",
+    "Lib/site-packages/tornado/test/locks_test.py",
+    "Lib/site-packages/tornado/test/log_test.py",
+    "Lib/site-packages/tornado/test/netutil_test.py",
+    "Lib/site-packages/tornado/test/options_test.cfg",
+    "Lib/site-packages/tornado/test/options_test.py",
+    "Lib/site-packages/tornado/test/options_test_types.cfg",
+    "Lib/site-packages/tornado/test/options_test_types_str.cfg",
+    "Lib/site-packages/tornado/test/process_test.py",
+    "Lib/site-packages/tornado/test/property_test.py",
+    "Lib/site-packages/tornado/test/queues_test.py",
+    "Lib/site-packages/tornado/test/resolve_test_helper.py",
+    "Lib/site-packages/tornado/test/routing_test.py",
+    "Lib/site-packages/tornado/test/runtests.py",
+    "Lib/site-packages/tornado/test/security_corpus_test.py",
+    "Lib/site-packages/tornado/test/simple_httpclient_test.py",
+    "Lib/site-packages/tornado/test/static/dir/index.html",
+    "Lib/site-packages/tornado/test/static/robots.txt",
+    "Lib/site-packages/tornado/test/static/sample.xml",
+    "Lib/site-packages/tornado/test/static/sample.xml.bz2",
+    "Lib/site-packages/tornado/test/static/sample.xml.gz",
+    "Lib/site-packages/tornado/test/static_foo.txt",
+    "Lib/site-packages/tornado/test/tcpclient_test.py",
+    "Lib/site-packages/tornado/test/tcpserver_test.py",
+    "Lib/site-packages/tornado/test/template_test.py",
+    "Lib/site-packages/tornado/test/templates/utf8.html",
+    "Lib/site-packages/tornado/test/test.crt",
+    "Lib/site-packages/tornado/test/test.key",
+    "Lib/site-packages/tornado/test/testing_test.py",
+    "Lib/site-packages/tornado/test/twisted_test.py",
+    "Lib/site-packages/tornado/test/util.py",
+    "Lib/site-packages/tornado/test/util_test.py",
+    "Lib/site-packages/tornado/test/web_test.py",
+    "Lib/site-packages/tornado/test/websocket_test.py",
+    "Lib/site-packages/tornado/test/wsgi_test.py",
+    "Lib/site-packages/tornado/testing.py",
+    "Lib/site-packages/tornado/util.py",
+    "Lib/site-packages/tornado/web.py",
+    "Lib/site-packages/tornado/websocket.py",
+    "Lib/site-packages/tornado/wsgi.py",
+    "Lib/site-packages/tornado-6.6.1.dist-info/INSTALLER",
+    "Lib/site-packages/tornado-6.6.1.dist-info/METADATA",
+    "Lib/site-packages/tornado-6.6.1.dist-info/RECORD",
+    "Lib/site-packages/tornado-6.6.1.dist-info/REQUESTED",
+    "Lib/site-packages/tornado-6.6.1.dist-info/WHEEL",
+    "Lib/site-packages/tornado-6.6.1.dist-info/direct_url.json",
+    "Lib/site-packages/tornado-6.6.1.dist-info/licenses/LICENSE",
+    "Lib/site-packages/tornado-6.6.1.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/tornado/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "eac824d79de566b53dfd9788fbd6e4dc7e35d5bf690a6f3272b89ef28a2fa7f4",
+        "size_in_bytes": 1761
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "cc8e666ce761c9b34443e653760b00248ff092e77a2d8161c316f57ed3c875f3",
+        "size_in_bytes": 480
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a30b5d9b208f61a349fac522416952825b0704e92d6feb083014a04857f462e4",
+        "size_in_bytes": 1045
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/_locale_data.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3ce1ac19928105325f349d42dc1c52d6e57d96deaa177c5d0defe22ce8e2492c",
+        "size_in_bytes": 3988
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/auth.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "22e6f6b6057e0a01c1f727abcc4435b8fa9f9a8f591e52514b2361a16618db44",
+        "size_in_bytes": 54680
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/autoreload.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "99fa1558bb754f18f186d47d5cf0ffc5be4ec451057fd6a6cdabdca7025b68a1",
+        "size_in_bytes": 11758
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/concurrent.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c03430bb1eb294d179e6e7122cb0623b310441adf29548c300be91323414b35a",
+        "size_in_bytes": 10298
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/curl_httpclient.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c14305835d643483f95687e211b66045c28de2de9fe5624c072d16aab45f835d",
+        "size_in_bytes": 33907
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/escape.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b74115a540bfe6ad354d06636b34000008f62b04902c86d8f133b99d686917ae",
+        "size_in_bytes": 17296
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/gen.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "21d8d325436682ea8ebded0660fac99885371de68cba6131ae41bb670c3b25db",
+        "size_in_bytes": 36754
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/http1connection.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fb4c1f80b7367e4810216531e2f9d9704df3611c8dab6339ac57f31280671820",
+        "size_in_bytes": 46809
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/httpclient.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "93f8697477cf548cc81be449b23fabbba9f6b58a8c9a9e3e825bef2093a85008",
+        "size_in_bytes": 34378
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/httpserver.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "53684ac9cb6bc3d453b847fddf514d0da251ce2b7e899257d91ad17833fff67f",
+        "size_in_bytes": 18524
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/httputil.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "95a3ca473352ac06a3a984cfa8324cd0ebedcb78d499d8c3c2ebb5590b6fa0bb",
+        "size_in_bytes": 54279
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/ioloop.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d9b49b5f1d6d1d275a73aecfd4087e95d94ae05bd95d81b562d7d6281fce5494",
+        "size_in_bytes": 38312
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/iostream.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2c966466fdcb85d200606d729db9c20e78c88e8b22654ad3a7f35ecdd856c161",
+        "size_in_bytes": 67827
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/locale.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "87b25a03de7d3073a1b16d86212929fde98b43c5fccb6aaf7bf053e15134bcf4",
+        "size_in_bytes": 23800
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/locks.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8ceade414262c29eb7a950da21a9d28f5497bbc171c8926a7b74eaa2cc714976",
+        "size_in_bytes": 23330
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/log.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ef50f0f216d2ec1c66cd8f69adbcbba6ad1bcbf57b035e4f33de1b76f41fe467",
+        "size_in_bytes": 12576
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/netutil.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "954a684a883bfa46016dc0a56b92454ec3c54ca91ec1728e8525eb83d9acbfe6",
+        "size_in_bytes": 26828
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/options.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "16fdfb43c788bb4555337dc5ebe1f0c40ba844685b20a007e81aeea2bfb4c363",
+        "size_in_bytes": 31806
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/process.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "23b6f6ce7fce59b0519675b7647aa274cd04085f6600282e2f621656c096edaf",
+        "size_in_bytes": 14475
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/queues.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "240f2e1f4b6c291eff1d069a7778c6a22ee748c2c92ba2f674f316518c88d2c5",
+        "size_in_bytes": 17943
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/routing.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "53b73263bab2c5e5ce73d5340d1bcf1bde9f9499e2eb22a2d56f6d7445ca4eaf",
+        "size_in_bytes": 31673
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/simple_httpclient.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9c88237da2b955e2fea7b3c170953e6562211041b8834f455d091de091460071",
+        "size_in_bytes": 36794
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/tcpclient.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e59a6675323b8a091596bac2409f1f8a7d678059426ea82368948e36fdb65312",
+        "size_in_bytes": 16917
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/tcpserver.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2833eec57ccc25bcbe3e1c50e56c13a49d2057687bbff575d13391a900e96ad3",
+        "size_in_bytes": 14523
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/template.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a69a75fe194e54a2e1bebe65a936bbfd5157453fb3ffdc8a8562f35aacac272b",
+        "size_in_bytes": 50974
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/testing.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b42555489d3fdc3ce3b93b63e278e57c8c13944cccbe53c52012fb9790c5b8e9",
+        "size_in_bytes": 36607
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/util.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3de9b1eef8ea9f0efdfcd3804c9e98872bd5a6e3b84c3962d5fcbc1f4901ff86",
+        "size_in_bytes": 21198
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/web.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e6654dcf8866ca8047bdfb3f55342dd46760823c890be7c275e2d72bc00f4077",
+        "size_in_bytes": 186182
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/websocket.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "df6fff941cf8bacd0f8f8f67ef7fbb0701def7aee6e225f8f4a2e0ba73826a04",
+        "size_in_bytes": 78982
+      },
+      {
+        "_path": "Lib/site-packages/tornado/__pycache__/wsgi.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "29e8687493523b068369aa1ba23b0aca77cf5534a4e00ff1089f95ee15573cb0",
+        "size_in_bytes": 12444
+      },
+      {
+        "_path": "Lib/site-packages/tornado/_locale_data.py",
+        "path_type": "hardlink",
+        "sha256": "00ef19b59ef955e66c891a62adb1fe14dbf3dce1434311907179aa4f6f6f696a",
+        "size_in_bytes": 4503
+      },
+      {
+        "_path": "Lib/site-packages/tornado/auth.py",
+        "path_type": "hardlink",
+        "sha256": "d594eda233990a5b12d30018c6df531fc5d64e46aeef74b764700a7cea1d19c6",
+        "size_in_bytes": 49146
+      },
+      {
+        "_path": "Lib/site-packages/tornado/autoreload.py",
+        "path_type": "hardlink",
+        "sha256": "6e8daa27e563b03df6a0cf82bdc5f08a445c23d37c5439c4809d14116f2991ce",
+        "size_in_bytes": 13126
+      },
+      {
+        "_path": "Lib/site-packages/tornado/concurrent.py",
+        "path_type": "hardlink",
+        "sha256": "cd277e66951be90cc9bcc1c5706738b97ef4b6ab9ddccb585ef952c6d87b0d79",
+        "size_in_bytes": 8393
+      },
+      {
+        "_path": "Lib/site-packages/tornado/curl_httpclient.py",
+        "path_type": "hardlink",
+        "sha256": "86aba786f3be2df566679fcfb0ae485ff8b69fc64397f8a57d89ff8db19b884d",
+        "size_in_bytes": 31710
+      },
+      {
+        "_path": "Lib/site-packages/tornado/escape.py",
+        "path_type": "hardlink",
+        "sha256": "d8479b7cb74d72fa12690f6da60338394812970f9b681fed3677a5c6e38935dd",
+        "size_in_bytes": 16693
+      },
+      {
+        "_path": "Lib/site-packages/tornado/gen.py",
+        "path_type": "hardlink",
+        "sha256": "d08e2d46799f1e5a4c2fb7aec291829a57a2b5a9ecde22b363235b4d4dadd3c2",
+        "size_in_bytes": 33550
+      },
+      {
+        "_path": "Lib/site-packages/tornado/http1connection.py",
+        "path_type": "hardlink",
+        "sha256": "b8d16c8eba085659b9cce321c6725d416a83fffdd1f3f8d2297e218e30678e4a",
+        "size_in_bytes": 43739
+      },
+      {
+        "_path": "Lib/site-packages/tornado/httpclient.py",
+        "path_type": "hardlink",
+        "sha256": "8592ac849f7bd4a81b6f9ccec04c22a75705ab5c450a1d84311f30962c40f609",
+        "size_in_bytes": 31860
+      },
+      {
+        "_path": "Lib/site-packages/tornado/httpserver.py",
+        "path_type": "hardlink",
+        "sha256": "27b445788c2c7747ea849ae76fb3262f34f74446d495b9d70302f4c1723f09b8",
+        "size_in_bytes": 15903
+      },
+      {
+        "_path": "Lib/site-packages/tornado/httputil.py",
+        "path_type": "hardlink",
+        "sha256": "52f351a47df3e6d62bbeda132ad74c633c86e4d4919560e382ac74bea6742460",
+        "size_in_bytes": 51161
+      },
+      {
+        "_path": "Lib/site-packages/tornado/ioloop.py",
+        "path_type": "hardlink",
+        "sha256": "1a2185f63124e502ba0cc567f508b1771a8a21adea8703730fade72294d37f1f",
+        "size_in_bytes": 37056
+      },
+      {
+        "_path": "Lib/site-packages/tornado/iostream.py",
+        "path_type": "hardlink",
+        "sha256": "eb92fea72fa78b3b3325af98d94652c268c3512e36ee42698e8e65ae1192fc79",
+        "size_in_bytes": 67427
+      },
+      {
+        "_path": "Lib/site-packages/tornado/locale.py",
+        "path_type": "hardlink",
+        "sha256": "890e1f79ea837104dce7757ff554c637e92d27fecd3d384eebb389e9f2800ec9",
+        "size_in_bytes": 21066
+      },
+      {
+        "_path": "Lib/site-packages/tornado/locks.py",
+        "path_type": "hardlink",
+        "sha256": "f1b2e0c5597175e20b4764aa261986bfc1ef84b1ee69b61b42feb40c4946513f",
+        "size_in_bytes": 17870
+      },
+      {
+        "_path": "Lib/site-packages/tornado/log.py",
+        "path_type": "hardlink",
+        "sha256": "3dfe06675fbe5b261e78ffdac5dd7143df194089e81a0b04751a970fc722c175",
+        "size_in_bytes": 12513
+      },
+      {
+        "_path": "Lib/site-packages/tornado/netutil.py",
+        "path_type": "hardlink",
+        "sha256": "5ff122f94415ddf083cafc515bbe997a022f6dd5e7488fe03144010ad441303a",
+        "size_in_bytes": 25640
+      },
+      {
+        "_path": "Lib/site-packages/tornado/options.py",
+        "path_type": "hardlink",
+        "sha256": "2b2637796a7284926a76839f0851c5d49d0ab3fa9ce74a31d0d90d9bd03c2165",
+        "size_in_bytes": 25689
+      },
+      {
+        "_path": "Lib/site-packages/tornado/platform/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/tornado/platform/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2decbcb97b77791e3cd15977c5dbebc538b69c2343fe9b5f038849bf671b194a",
+        "size_in_bytes": 143
+      },
+      {
+        "_path": "Lib/site-packages/tornado/platform/__pycache__/asyncio.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "18f1c6fbb4e25f49e8e97fb2d5f04829c21c67a6404ccd9c4e198db59bf1f83e",
+        "size_in_bytes": 32495
+      },
+      {
+        "_path": "Lib/site-packages/tornado/platform/__pycache__/caresresolver.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9178d24e8abe4d2c52b9e7f78bd51d112ab5d66ff6b6d8de3ef02fdd6e4eb771",
+        "size_in_bytes": 5024
+      },
+      {
+        "_path": "Lib/site-packages/tornado/platform/__pycache__/twisted.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "704647d397e35a7fb2db15788dba1254faa40c61b1fe655172848435ec30d077",
+        "size_in_bytes": 2236
+      },
+      {
+        "_path": "Lib/site-packages/tornado/platform/asyncio.py",
+        "path_type": "hardlink",
+        "sha256": "cfe224abe3108cfcab68cf551903f07d112f5a8f4e5b1f84783ffcbadbd89f9d",
+        "size_in_bytes": 29963
+      },
+      {
+        "_path": "Lib/site-packages/tornado/platform/caresresolver.py",
+        "path_type": "hardlink",
+        "sha256": "b3233b6180b7c45e494140f127ada518e11d04e38421930ed5adc40d982fadfb",
+        "size_in_bytes": 3448
+      },
+      {
+        "_path": "Lib/site-packages/tornado/platform/twisted.py",
+        "path_type": "hardlink",
+        "sha256": "c8850c7b4a03957a9418fa37c0c231102f2e651537f581f271ac409828c9f3b8",
+        "size_in_bytes": 2135
+      },
+      {
+        "_path": "Lib/site-packages/tornado/process.py",
+        "path_type": "hardlink",
+        "sha256": "9ed3e95bd02fcc59f1c140c9e891cd0cc0785d74afe3c3449a714ff26fd4b2cb",
+        "size_in_bytes": 12525
+      },
+      {
+        "_path": "Lib/site-packages/tornado/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/tornado/queues.py",
+        "path_type": "hardlink",
+        "sha256": "d65496baf7286b9359acee7332749cc48d1bbb1cac707d518a2915884e6bdeb6",
+        "size_in_bytes": 12966
+      },
+      {
+        "_path": "Lib/site-packages/tornado/routing.py",
+        "path_type": "hardlink",
+        "sha256": "56bd6fb7ff8d034c4b8181c244e39d957db6e9fd90f115eedcf410e8f27f3832",
+        "size_in_bytes": 24937
+      },
+      {
+        "_path": "Lib/site-packages/tornado/simple_httpclient.py",
+        "path_type": "hardlink",
+        "sha256": "6bed4b870bf30baa548feba173d30363e09e2d4626ba1ea3627af1ab4cf7d691",
+        "size_in_bytes": 30963
+      },
+      {
+        "_path": "Lib/site-packages/tornado/speedups.pyd",
+        "path_type": "hardlink",
+        "sha256": "59b8a4d9655004ad06a41754363838412970bcfcc4151a1afde8f37ff2f7229b",
+        "size_in_bytes": 23368
+      },
+      {
+        "_path": "Lib/site-packages/tornado/speedups.pyi",
+        "path_type": "hardlink",
+        "sha256": "cdeec12faa64f4bf511c3420e14c2f8c06a9449e0db019cd5e0c4a375302635b",
+        "size_in_bytes": 59
+      },
+      {
+        "_path": "Lib/site-packages/tornado/tcpclient.py",
+        "path_type": "hardlink",
+        "sha256": "e4a81ae10e0c9fcf81bcd5aa5cc234cec331aa038a43af66f949f6a7be1f54a8",
+        "size_in_bytes": 14891
+      },
+      {
+        "_path": "Lib/site-packages/tornado/tcpserver.py",
+        "path_type": "hardlink",
+        "sha256": "782a3416f0c0edbd1d071e8ed845ed98d0eebe5664c741a478bcba032b692b0b",
+        "size_in_bytes": 14826
+      },
+      {
+        "_path": "Lib/site-packages/tornado/template.py",
+        "path_type": "hardlink",
+        "sha256": "c6fd3779c4ee0f974f0838f181b5e7f656537468917827c75ecf00ea667f44a1",
+        "size_in_bytes": 38319
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "339ca5a6c38cbd0240728d0e7aee2bfb09fbcce7d2076e72080af5233d2fd0d7",
+        "size_in_bytes": 302
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "4f89c32130eae226e13905a1abf9e5861c10a5868dd829c2b0fa5ecec11885ef",
+        "size_in_bytes": 139
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/__main__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fbb4e527b23c1cfc9f4bb6b2f4ef43b07f55f7cede149ae41acef5b2dccce7fc",
+        "size_in_bytes": 291
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/api_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "338eec373a5a73172ef3ea43181d9808784647cf83326dcf1a3f6a13af652f57",
+        "size_in_bytes": 25945
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/asyncio_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "46faf4e0d1a0af979f4ed4e4fa3544cf0ac856de86cec57eb94624b532e0a284",
+        "size_in_bytes": 20219
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/auth_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "896d59de1f2bfed6774aeb930eef8f86cbd65cfbc23f7487dbb7e5da2001875f",
+        "size_in_bytes": 34524
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/autoreload_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f2789acd6f34bf0c60880860e53eff4f938129f9cad1cf34221e9cf2d8c0d820",
+        "size_in_bytes": 8946
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/circlerefs_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "cc00d1cb6ab8ff79d52cd7cdc899e0653f21bd65f7325f829a5a039d2cedde2a",
+        "size_in_bytes": 14456
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/concurrent_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b0fd35157fec8b03e3c2b7a0eee67b82470d22693ed96d4f3410f15ee764b465",
+        "size_in_bytes": 15288
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/curl_httpclient_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1c20d916a9acf1c2b4c7b283ffec7d42d8239d0b5248de89e710d28842ae931e",
+        "size_in_bytes": 28496
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/escape_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "af4e685d515b30801d04fc283d5ea9fd539a50371e9239a811d56e01d5ad080d",
+        "size_in_bytes": 16188
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/gen_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "5018ea4959371f77738f93ecb325db34dc004b83d51c6fa8bd2886c8f4750899",
+        "size_in_bytes": 75599
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/http1connection_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3f9e6ceb96eb377198afdf7702160fd2057f9e9d24fd4416b3c6e462fd77554a",
+        "size_in_bytes": 12995
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/httpclient_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e0b9b018cf27f47dff6bdbcf2508b9c20baa810fd327313e3e1859cb1cc5f242",
+        "size_in_bytes": 74294
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/httpserver_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b29877b00f6c78a3a748a60307f9b6ddd8aba7f0df20f75ab86ad8c02a60dba2",
+        "size_in_bytes": 101837
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/httputil_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c05952c86a22a6270a3741564dd958b514d4595e3e689b7450165443d3a45503",
+        "size_in_bytes": 43140
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/import_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "42b0e617e7e4286e612810111d96ecf29acbe0d3efa9140270bf85d90e1d7db0",
+        "size_in_bytes": 3188
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/ioloop_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8b86c5b77b4f9fbc9be34b0a13b3be518ea9e81c90274cb146bdcaf4a36c1f7c",
+        "size_in_bytes": 51245
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/iostream_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "111dd37807d9f228305e6c8dc68e90d280b0b1861cd604e4689a27d4b0ee8c0d",
+        "size_in_bytes": 103583
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/locale_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3907c18e3020b20fbe924d8be224e0d9063e1838aac964f573f883bf9542e74f",
+        "size_in_bytes": 11431
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/locks_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a801b1b855502d946417e168ba1110243ba3bb7bf0f59df020a95e2164952191",
+        "size_in_bytes": 34724
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/log_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "601bc9f45dc4064bacf434e9f60656e21e8ac9b64d0d361ebe7e701b46804e05",
+        "size_in_bytes": 14952
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/netutil_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b06b16a10252bb80deb71f8057dccf56945b2ade8544155ecb068f0572de56d7",
+        "size_in_bytes": 13123
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/options_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ccdfc284d66c02716b63d5dab0bb84ac90975f027d397f9d5a9397b9190f67ad",
+        "size_in_bytes": 19672
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/process_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9b89edf35d62c9600f736091a91c55afbbff331f7ec7f5fb3d650a9e8d7255a4",
+        "size_in_bytes": 14772
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/property_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fa14ed3f41c1b2d328baea3e32f7dea7d32a3da93c7cff0c7b181d375ea7725c",
+        "size_in_bytes": 34412
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/queues_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "861bec9a9d6b19ab4202bf2ce7a431f2822cf5e45661bdd6ab2d5a2d6aed229a",
+        "size_in_bytes": 28840
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/resolve_test_helper.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "833984e2d18c20b23a50fc05214cf33f40e0220864f520e9d3ec66149f074021",
+        "size_in_bytes": 564
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/routing_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f38e4758f994fb97675b5d8a7ad3cc255f496a5f18216e5c7caaefb344fc4af7",
+        "size_in_bytes": 15702
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/runtests.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "44d1d1e5d1a80f7a6962710bb6c270892164929ac52f993f7d628cd03b463597",
+        "size_in_bytes": 10474
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/security_corpus_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6f3e2c263441e71e2eafc3e9a574ae87c2b9de17487142b406c4c1f757038568",
+        "size_in_bytes": 27790
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/simple_httpclient_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0e189be241b1fc769188eebc7619819b5b51676f5fda246f80679d605811d237",
+        "size_in_bytes": 77204
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/tcpclient_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1d3bb4a867a3bfacbf82cd88138ba29302f2e022274f8234cad223f1f0735944",
+        "size_in_bytes": 43945
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/tcpserver_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "cd8ee2d51ce7f530ec34a0f28c0e7d5750931b015cba46e3de81568aed96f982",
+        "size_in_bytes": 11816
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/template_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "43febe4db7330297de778e0500da922e99fe034f067555a544fa5d3cdc6e9a95",
+        "size_in_bytes": 28429
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/testing_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "cd76fac6f10d9aa8acf6cb2cb90297ce88f7aae53d8df5837180c683d29a6876",
+        "size_in_bytes": 21876
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/twisted_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6a5060959be631153b7428e448741e8ddd77f392187fa92f1bc4cf3e7b4e3861",
+        "size_in_bytes": 2303
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/util.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "28d54adc054a1ba379c8aaa78049635c241f1098e1f201015a19ff9a93744953",
+        "size_in_bytes": 16398
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/util_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8c9320dbab30e3899663f5a87089057b0228c93330cc81784de7fcd7a2df43c3",
+        "size_in_bytes": 31143
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/web_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "70428026390814c6720207ce616266366a74d41f243faf1d3915c1537fe0738d",
+        "size_in_bytes": 289756
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/websocket_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6f82aeac8b0931f6d35cf31fa0f47f5036102a14ea00e77d2d140b3a5dfedcac",
+        "size_in_bytes": 77076
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/__pycache__/wsgi_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1699b2745d9164536fb134abdc8f7467d499cb80c428f543b8c8998b498232bf",
+        "size_in_bytes": 7573
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/api.txt",
+        "path_type": "hardlink",
+        "sha256": "c03b3daf7978b3f7074d8767d48ad02af3916ba2ba5df883954cadbb74819282",
+        "size_in_bytes": 77287
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/api_test.py",
+        "path_type": "hardlink",
+        "sha256": "af533a0908e564511f5a2eb50d3d95d32eea32840ab5bdd3395bfe52aeb32545",
+        "size_in_bytes": 15925
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/asyncio_test.py",
+        "path_type": "hardlink",
+        "sha256": "3faa62d4d999d9fb044b25049c292b0a462d272185d79d775a78df245b989267",
+        "size_in_bytes": 14309
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/auth_test.py",
+        "path_type": "hardlink",
+        "sha256": "d2d64d8935b59fbbc118974ede9ed91ac8fd37f303cdff506d20dc49c807868f",
+        "size_in_bytes": 24342
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/autoreload_test.py",
+        "path_type": "hardlink",
+        "sha256": "cb6467ff37df7d7dbf37ebdc2c901c4994724075859a6c78a4ea65a84f4c1dad",
+        "size_in_bytes": 9140
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/circlerefs_test.py",
+        "path_type": "hardlink",
+        "sha256": "fe292c0a2c99da347aa9e0cb64565d63b737975475009e1e7a7d29073b9c0426",
+        "size_in_bytes": 8866
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/concurrent_test.py",
+        "path_type": "hardlink",
+        "sha256": "fee4701ad8656a08ef9073e9dbfe8fcb9c2f74f9bea63a9df458d25e07f4ba2d",
+        "size_in_bytes": 7441
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/csv_translations/fr_FR.csv",
+        "path_type": "hardlink",
+        "sha256": "d14b0ccdf875730df241d852ee90a645f4280246ea5a9833ce876966aa7bb6d3",
+        "size_in_bytes": 18
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/curl_httpclient_test.py",
+        "path_type": "hardlink",
+        "sha256": "cdcb2dd0c45c3c7cac633b85896ca7a4e57c92721dae343f9c08d8874f8d6bef",
+        "size_in_bytes": 18295
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/escape_test.py",
+        "path_type": "hardlink",
+        "sha256": "e4a717ea93644a85f86f18274a5436f7b195737ee77fff4d658348bcf365d862",
+        "size_in_bytes": 15175
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/gen_test.py",
+        "path_type": "hardlink",
+        "sha256": "eccc95342843dc9080da2e7b3defc684c4b97f26673e32e7469400a9e64cf553",
+        "size_in_bytes": 38517
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/gettext_translations/fr_FR/LC_MESSAGES/tornado_test.mo",
+        "path_type": "hardlink",
+        "sha256": "7e5d19559225370c14f653f1dbda606785fe1dfc84558a6126eed45ad965ee3a",
+        "size_in_bytes": 665
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/gettext_translations/fr_FR/LC_MESSAGES/tornado_test.po",
+        "path_type": "hardlink",
+        "sha256": "0a5c3a1f2414728a46576e6ac37a6fc37827d59a99458ae8bec8bc3d04d00273",
+        "size_in_bytes": 1049
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/http1connection_test.py",
+        "path_type": "hardlink",
+        "sha256": "77d898992b6ce1a5530ea9aa3691fd0fe5a4d5b45e40daae904ac4a32210f436",
+        "size_in_bytes": 6905
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/httpclient_test.py",
+        "path_type": "hardlink",
+        "sha256": "23a8b47d8142e2cf6dab1b1e6fdb52c72c7dfd5e4d15fd9eabee3cb50ba0e67c",
+        "size_in_bytes": 55471
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/httpserver_test.py",
+        "path_type": "hardlink",
+        "sha256": "20fe8868d091386022fe0552aba57f7fe97181e3b0b24eb82e8ac43f86a42968",
+        "size_in_bytes": 56390
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/httputil_test.py",
+        "path_type": "hardlink",
+        "sha256": "b5fd7e2179789e1d43405fb46efc6970f6fb222220493fe1b0b82788b2ea7f32",
+        "size_in_bytes": 32948
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/import_test.py",
+        "path_type": "hardlink",
+        "sha256": "43cb8ac18a3fac0ae1f3337288baec420ac6625c0f882556e81bebf8b0cc373f",
+        "size_in_bytes": 2341
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/ioloop_test.py",
+        "path_type": "hardlink",
+        "sha256": "378ca217daa6578e224425aed418bbd210dea2fb3c7c5737efbf7b27a43959b9",
+        "size_in_bytes": 27822
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/iostream_test.py",
+        "path_type": "hardlink",
+        "sha256": "61ed68f1e33ca35997dd690be5e7fe726362390a53d39bd328dd71e4adbad69f",
+        "size_in_bytes": 64073
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/locale_test.py",
+        "path_type": "hardlink",
+        "sha256": "1c16ad6f69f51a5bbb632ab40d8ddcfc4514c8e4bcd35193ef4d7ea311d6992d",
+        "size_in_bytes": 6629
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/locks_test.py",
+        "path_type": "hardlink",
+        "sha256": "60caa699fd62f106107223fd860b04e7d3404c3749d701a81c9039ea2b4c3229",
+        "size_in_bytes": 16922
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/log_test.py",
+        "path_type": "hardlink",
+        "sha256": "c7fd2b524f6d5faa5ec9a76a22a41f2382bd9a663fa8f7216067b4b6e422527d",
+        "size_in_bytes": 8910
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/netutil_test.py",
+        "path_type": "hardlink",
+        "sha256": "dd31419e0b0cbd53ae9c7093b57585c4cf4016de941ba32b09d3cfeae3a4cf2a",
+        "size_in_bytes": 7261
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/options_test.cfg",
+        "path_type": "hardlink",
+        "sha256": "4a952ea64f8c7d704c84b10da97983f8ae5ad8ca7cf3c444a9f20242ea5c82a7",
+        "size_in_bytes": 69
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/options_test.py",
+        "path_type": "hardlink",
+        "sha256": "6284cb86f7354f3930792820047be7e26db82bfe4f5c7503d92f8da1d0d448aa",
+        "size_in_bytes": 11806
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/options_test_types.cfg",
+        "path_type": "hardlink",
+        "sha256": "d7bb00b9b4438a7617fc34617426952745295f501e7d9f68ff0436ca9315c0bd",
+        "size_in_bytes": 296
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/options_test_types_str.cfg",
+        "path_type": "hardlink",
+        "sha256": "ca922876bb69ca6497d87b1ebc6249e00d3ba0b89f6f97df901212a20dfae2aa",
+        "size_in_bytes": 172
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/process_test.py",
+        "path_type": "hardlink",
+        "sha256": "a999ea297e8dbf45feeece0a07052a4385b15f279e981ffce30e8fa92d0c8fa9",
+        "size_in_bytes": 11257
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/property_test.py",
+        "path_type": "hardlink",
+        "sha256": "84d61607547e27744f56bc30c84943f3aee8f105bbc7104b0d6df3812e5f904c",
+        "size_in_bytes": 19963
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/queues_test.py",
+        "path_type": "hardlink",
+        "sha256": "948beb206989f01d8af4c2d90b00220830ba0ea0ac7f6e83cea09cbb395f1e1d",
+        "size_in_bytes": 14028
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/resolve_test_helper.py",
+        "path_type": "hardlink",
+        "sha256": "ad388e302e0a568ff6d57bec2e1b626428daaae93fcede8354cfe10b208cef21",
+        "size_in_bytes": 410
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/routing_test.py",
+        "path_type": "hardlink",
+        "sha256": "727487806dd8078e7554213560c7428520504f6b76859f89796bb3394e282e7a",
+        "size_in_bytes": 8787
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/runtests.py",
+        "path_type": "hardlink",
+        "sha256": "8ba73dc193c81b601b4b66702611016aacb35ea32f5e1299d178caa7f0e65225",
+        "size_in_bytes": 7347
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/security_corpus_test.py",
+        "path_type": "hardlink",
+        "sha256": "659d0ab389042c58f19ad996088ab5a05d3febf10954f9a24f7906af29d4dd57",
+        "size_in_bytes": 22249
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/simple_httpclient_test.py",
+        "path_type": "hardlink",
+        "sha256": "00321ca6906e8be5cfe2b726fd58a87659aa615892695c222884a607ec9d01ad",
+        "size_in_bytes": 42162
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/static/dir/index.html",
+        "path_type": "hardlink",
+        "sha256": "b41c016a75128c8494cb40556a7fd034a91874b6aef2ab3ffcfd06f680223fbf",
+        "size_in_bytes": 18
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/static/robots.txt",
+        "path_type": "hardlink",
+        "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+        "size_in_bytes": 26
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/static/sample.xml",
+        "path_type": "hardlink",
+        "sha256": "ecb7937f5e81583b9c8a9b1469964aee80f1b4a10c0c7f6c16db0d4751baa4c1",
+        "size_in_bytes": 666
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/static/sample.xml.bz2",
+        "path_type": "hardlink",
+        "sha256": "d9097971c5a7692a43753ca2a229e8ec1c3f75c185906fd140ee4b9b971f4fa0",
+        "size_in_bytes": 285
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/static/sample.xml.gz",
+        "path_type": "hardlink",
+        "sha256": "fc0a69d302a99f7d6565503d3ffaec972b4f9b87a2e46bcd3d52a1e79afb976f",
+        "size_in_bytes": 264
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/static_foo.txt",
+        "path_type": "hardlink",
+        "sha256": "0dd00a001cc76fc92e9c6ac0bd4a132e71e581d4cdfbafcf8c7d62ad59a8926f",
+        "size_in_bytes": 95
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/tcpclient_test.py",
+        "path_type": "hardlink",
+        "sha256": "b85c6b599b6d09430629bd66b8560f9e795a55b3023d0d782c5b554e5fef60c7",
+        "size_in_bytes": 24940
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/tcpserver_test.py",
+        "path_type": "hardlink",
+        "sha256": "5bd26f6faebb932d76335312fd63ea294acb7f901b83fb3832e3c3d5386930aa",
+        "size_in_bytes": 8660
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/template_test.py",
+        "path_type": "hardlink",
+        "sha256": "42ab541cb09dd40242af05f8728d06791d5d22125b0ae91785b18ec492e7a69e",
+        "size_in_bytes": 18178
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/templates/utf8.html",
+        "path_type": "hardlink",
+        "sha256": "f5dd5e89ac392828d44c26d144897f44b4b2d0b0895da3be6f3545d8bff7d9f3",
+        "size_in_bytes": 7
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/test.crt",
+        "path_type": "hardlink",
+        "sha256": "6702d3f46ec174de6845c083e3c9be88013d253f12092a243d5cc960cc3dbafa",
+        "size_in_bytes": 1042
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/test.key",
+        "path_type": "hardlink",
+        "sha256": "2c95ec86909e3299af80778674140159a44c2b8c8422f31a82e81d40572f0c74",
+        "size_in_bytes": 1708
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/testing_test.py",
+        "path_type": "hardlink",
+        "sha256": "2d40dddfeaae8736042d359eee09671cfcc9aec7ed864d195cefef0ee96e59ed",
+        "size_in_bytes": 10612
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/twisted_test.py",
+        "path_type": "hardlink",
+        "sha256": "ea3a3286e798a8513ba8a55825be46b08becacc6ef8c2ddc5804d325ccfdcff0",
+        "size_in_bytes": 2133
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/util.py",
+        "path_type": "hardlink",
+        "sha256": "08c1936584d4d5a9a826776598c7647266dbed775be20b2a80781a709dc6579a",
+        "size_in_bytes": 14123
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/util_test.py",
+        "path_type": "hardlink",
+        "sha256": "28a793196d8ce8efdaac8d4d2002f064813aaba31a13b7d1a70fea7e99e84c6b",
+        "size_in_bytes": 19343
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/web_test.py",
+        "path_type": "hardlink",
+        "sha256": "3faed2de244bd9280e14d595f58a06ca3926d7e0b9ac4078a945cfe3a3ee4019",
+        "size_in_bytes": 176372
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/websocket_test.py",
+        "path_type": "hardlink",
+        "sha256": "bb4c23c297dbc4f019885aedfdbff87c2b861f28174f1e3792b3763a8c3af9a3",
+        "size_in_bytes": 44950
+      },
+      {
+        "_path": "Lib/site-packages/tornado/test/wsgi_test.py",
+        "path_type": "hardlink",
+        "sha256": "731d5d165748c65d1a0ce6a6a69f8010b0e73a50a1daab8d967fbd758dee291b",
+        "size_in_bytes": 3946
+      },
+      {
+        "_path": "Lib/site-packages/tornado/testing.py",
+        "path_type": "hardlink",
+        "sha256": "d3099ecde0545c2635c9d122a40041441f032cb5bc4cac57399b852cf513ca61",
+        "size_in_bytes": 32901
+      },
+      {
+        "_path": "Lib/site-packages/tornado/util.py",
+        "path_type": "hardlink",
+        "sha256": "793a6fddc76f7c119cddb59138036f52ba1c3d8bd0aa2d61e474ae14b8cc97ff",
+        "size_in_bytes": 20759
+      },
+      {
+        "_path": "Lib/site-packages/tornado/web.py",
+        "path_type": "hardlink",
+        "sha256": "9d2f3bebb7fe6c3b33fd2398ff75a7a10643374316e5d263a98f2dde7a84e580",
+        "size_in_bytes": 172526
+      },
+      {
+        "_path": "Lib/site-packages/tornado/websocket.py",
+        "path_type": "hardlink",
+        "sha256": "6601c0eecbd2dbe3320d7607bb5bc76326daed28485170670fba86c79d9cf2d7",
+        "size_in_bytes": 66744
+      },
+      {
+        "_path": "Lib/site-packages/tornado/wsgi.py",
+        "path_type": "hardlink",
+        "sha256": "45f0089e96983cfebb8bc11458c816e27eb708ca29e6e6e6eb7bf5c8016246f0",
+        "size_in_bytes": 10679
+      },
+      {
+        "_path": "Lib/site-packages/tornado-6.6.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/tornado-6.6.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "52c6092011f8a9fbdcf3f8e61e67dce1fdd221a4bd17f008c66d62afa07622b4",
+        "size_in_bytes": 2694
+      },
+      {
+        "_path": "Lib/site-packages/tornado-6.6.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "7fc369a6264028ea6faa05d53131dbd2699496b9eb26c23155ade517850c1845",
+        "size_in_bytes": 12825
+      },
+      {
+        "_path": "Lib/site-packages/tornado-6.6.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/tornado-6.6.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "0d1217bd0c48e4d031d6b1982a6f50e6951e44b86daaba83ac0992f762322605",
+        "size_in_bytes": 100
+      },
+      {
+        "_path": "Lib/site-packages/tornado-6.6.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "8075258f7a13bf7ed858996ce037ca9aefd0bb3a4d4180cb7caee7cc391b96af",
+        "size_in_bytes": 97
+      },
+      {
+        "_path": "Lib/site-packages/tornado-6.6.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358
+      },
+      {
+        "_path": "Lib/site-packages/tornado-6.6.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "e5000ad4c78da5681876a5a853c898943b8607c8fa3433e0c7eb925074ded00e",
+        "size_in_bytes": 8
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\stech\\AppData\\Local\\rattler\\cache\\pkgs\\tornado-6.6.1-py313h1c6eee0_0",
+    "type": 1
+  }
+}
